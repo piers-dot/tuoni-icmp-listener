@@ -1,0 +1,7 @@
+[versions]
+tuoni = "0.12.0"
+jackson = "2.19.0"
+
+[libraries]
+tuoni-sdk = { group = "com.shelldot.tuoni", name = "plugin-sdk", version.ref = "tuoni" }
+jackson-databind = { group = "com.fasterxml.jackson.core", name = "jackson-databind", version.ref = "jackson" }

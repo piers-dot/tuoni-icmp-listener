@@ -1,0 +1,26 @@
+CMakeFiles/icmp_shellcode.dir/src/shellcode_unity.c.obj: \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/src/shellcode_unity.c \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/src/crt_stubs.c \
+ /opt/homebrew/Cellar/mingw-w64/14.0.0/toolchain-x86_64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stddef.h \
+ /opt/homebrew/Cellar/mingw-w64/14.0.0/toolchain-x86_64/x86_64-w64-mingw32/include/stddef.h \
+ /opt/homebrew/Cellar/mingw-w64/14.0.0/toolchain-x86_64/x86_64-w64-mingw32/include/crtdefs.h \
+ /opt/homebrew/Cellar/mingw-w64/14.0.0/toolchain-x86_64/x86_64-w64-mingw32/include/corecrt.h \
+ /opt/homebrew/Cellar/mingw-w64/14.0.0/toolchain-x86_64/x86_64-w64-mingw32/include/_mingw.h \
+ /opt/homebrew/Cellar/mingw-w64/14.0.0/toolchain-x86_64/x86_64-w64-mingw32/include/_mingw_mac.h \
+ /opt/homebrew/Cellar/mingw-w64/14.0.0/toolchain-x86_64/x86_64-w64-mingw32/include/_mingw_secapi.h \
+ /opt/homebrew/Cellar/mingw-w64/14.0.0/toolchain-x86_64/x86_64-w64-mingw32/include/vadefs.h \
+ /opt/homebrew/Cellar/mingw-w64/14.0.0/toolchain-x86_64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdint.h \
+ /opt/homebrew/Cellar/mingw-w64/14.0.0/toolchain-x86_64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdint-gcc.h \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/src/win_api.c \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/include/win_api.h \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/src/shellcode_proto.c \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/include/shellcode_proto.h \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/include/icmp_transport.h \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/include/win_api.h \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/include/pipe_ipc.h \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/../agent/third_party/monocypher/monocypher.h \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/src/pipe_ipc.c \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/include/pipe_ipc.h \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/src/icmp_transport.c \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/include/icmp_transport.h \
+ /Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/src/shellcode_main.c

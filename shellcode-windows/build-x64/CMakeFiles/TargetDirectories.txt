@@ -1,0 +1,3 @@
+/Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/build-x64/CMakeFiles/icmp_shellcode.dir
+/Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/build-x64/CMakeFiles/edit_cache.dir
+/Users/piers/tuoni_plugins/icmp-plugin/shellcode-windows/build-x64/CMakeFiles/rebuild_cache.dir

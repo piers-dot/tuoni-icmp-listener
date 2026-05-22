@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Plugin-Id: piersdot.listener.agent-reverse-icmp
+Plugin-Version: 0.1.0
+Plugin-Provider: piersdot
+Plugin-Name: ICMP Reverse Listener
+Plugin-Description: ICMP covert channel listener — works with all Tuon
+ i payload types.
+Multi-Release: true
+

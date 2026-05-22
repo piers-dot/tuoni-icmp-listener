@@ -1,0 +1,1 @@
+/usr/bin/cc  -Os -fvisibility=hidden -O3 -DNDEBUG -arch x86_64 -dynamiclib -Wl,-headerpad_max_install_names  -Wl,-dead_strip -o icmp_implant.dylib -install_name @rpath/icmp_implant.dylib CMakeFiles/icmp_implant.dir/src/icmp_implant.c.o "CMakeFiles/icmp_implant.dir/Users/piers/tuoni_plugins/icmp-plugin/agent/third_party/monocypher/monocypher.c.o"

@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/piers/tuoni_plugins/icmp-plugin/shellcode-mac/build-arm64/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

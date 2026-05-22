@@ -1,0 +1,3 @@
+/Users/piers/tuoni_plugins/icmp-plugin/shellcode-mac/build-x64/CMakeFiles/icmp_implant.dir
+/Users/piers/tuoni_plugins/icmp-plugin/shellcode-mac/build-x64/CMakeFiles/edit_cache.dir
+/Users/piers/tuoni_plugins/icmp-plugin/shellcode-mac/build-x64/CMakeFiles/rebuild_cache.dir
