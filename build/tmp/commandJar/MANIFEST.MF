@@ -1,7 +1,0 @@
-Manifest-Version: 1.0
-Plugin-Id: piersdot.commands.icmp
-Plugin-Version: 0.1.0
-Plugin-Provider: piersdot
-Plugin-Name: ICMP Commands
-Plugin-Description: Sleep commands for ICMP agents.
-

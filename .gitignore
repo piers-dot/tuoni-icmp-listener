@@ -1,5 +1,10 @@
 build/
+sdk-stub/build/
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
 .gradle/
 .DS_Store
+
+# CMake build directories
+native-helper/build/
+shellcode-*/build*/

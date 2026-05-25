@@ -71,23 +71,44 @@ The listener tracks whether each agent owns its own AES key (`agentOwnsKey` flag
 
 Daily key rotation with a +/-1 day window allows agents to reconnect across midnight boundaries.
 
-## Building
+## Getting Started
 
-Requires Java 21+.
+### From Releases (recommended)
+
+Download the pre-built JARs from the [Releases](../../releases) page and deploy:
 
 ```bash
-# Build both plugin JARs (sdk-stub builds automatically)
+# Download latest release artifacts
+gh release download --repo piers-dot/tuoni-icmp-listener --pattern "*.jar" --dir /tmp/icmp-plugins/
+
+# Deploy to Tuoni server
+scp /tmp/icmp-plugins/*.jar server:/srv/tuoni/plugins/server/
+ssh server "docker restart tuoni-server"
+```
+
+Create a listener in the Tuoni UI with the `host` field set to the server's IP address.
+
+### Building from Source
+
+#### Prerequisites
+
+- Java 21+
+- Gradle
+- C compiler (for shellcode and native helper)
+- MinGW cross-compiler (for Windows shellcode only)
+
+#### Build the Plugin JARs
+
+```bash
+# Build both JARs (sdk-stub builds automatically)
 ./gradlew assemble
 ```
 
-Output:
-- `build/libs/tuoni-icmp-listener-0.1.0.jar`
-- `build/libs/tuoni-icmp-commands-0.1.0.jar`
+Output: `build/libs/tuoni-icmp-listener-0.1.0.jar` and `build/libs/tuoni-icmp-commands-0.1.0.jar`
 
-### Building the Shellcode
+#### Build Shellcode (optional — pre-built binaries are in `src/main/resources/native/`)
 
-#### Windows (requires MinGW cross-compiler)
-
+**Windows** (requires MinGW cross-compiler):
 ```bash
 cd shellcode-windows
 mkdir -p build-x64 && cd build-x64
@@ -95,49 +116,31 @@ cmake .. -DCMAKE_TOOLCHAIN_FILE=../mingw-x64.cmake
 make
 ```
 
-Output: `icmp_shellcode_x64.bin` -- copy to `src/main/resources/native/`.
-
-#### Linux
-
+**Linux:**
 ```bash
-cd shellcode-linux
-mkdir -p build && cd build
-cmake ..
-make
+cd shellcode-linux && mkdir -p build && cd build && cmake .. && make
 ```
 
-#### macOS
-
-The macOS shellcode (`shellcode-mac/src/icmp_implant.c`) is a standalone ICMP implant that uses raw sockets directly (no named pipe IPC).
-
-#### BSD
-
+**BSD:**
 ```bash
-cd shellcode-bsd
-mkdir -p build && cd build
-cmake ..
-make
+cd shellcode-bsd && mkdir -p build && cd build && cmake .. && make
 ```
 
-### Building the Native Helper
+**macOS:** The macOS shellcode (`shellcode-mac/src/icmp_implant.c`) is a standalone ICMP implant using raw sockets directly.
+
+#### Build the Native Helper (optional — pre-built binaries are in `src/main/resources/native/`)
 
 ```bash
-cd native-helper
-mkdir -p build && cd build
-cmake ..
-make
+cd native-helper && mkdir -p build && cd build && cmake .. && make
 ```
 
-Output: `icmp_listener_helper` -- copy to `src/main/resources/native/icmp_listener_helper_{x64,arm64}`.
+Copy output to `src/main/resources/native/icmp_listener_helper_{x64,arm64}`.
 
-## Deployment
-
-Copy both JARs to the Tuoni server plugins directory:
+#### Deploy
 
 ```bash
-cp build/libs/tuoni-icmp-*.jar /srv/tuoni/plugins/server/
-# Restart the Tuoni server container
-docker restart tuoni-server
+scp build/libs/tuoni-icmp-*.jar server:/srv/tuoni/plugins/server/
+ssh server "docker restart tuoni-server"
 ```
 
 Create a listener in the Tuoni UI with the `host` field set to the server's IP address.
