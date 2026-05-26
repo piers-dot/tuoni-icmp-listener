@@ -1,6 +1,6 @@
 # Commands
 
-The `tuoni-icmp-commands` plugin provides sleep control commands for ICMP agents. These are server-side only — they set JVM system properties that the ICMP listener reads, rather than sending commands to the agent.
+The `piersdot-commands-icmp` plugin provides sleep control commands for ICMP agents. These are server-side only — they set JVM system properties that the ICMP listener reads, rather than sending commands to the agent.
 
 ## sleep
 

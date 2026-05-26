@@ -17,7 +17,7 @@ A listener plugin that tunnels C2 traffic over ICMP echo request/reply packets, 
 ./gradlew assemble
 
 # Deploy to Tuoni server
-cp build/libs/tuoni-icmp-*.jar /srv/tuoni/plugins/server/
+cp build/libs/piersdot-*-icmp-*.jar /srv/tuoni/plugins/server/
 docker restart tuoni-server
 ```
 
@@ -27,15 +27,15 @@ Create a listener in the Tuoni UI with the `host` field set to the server's IP a
 
 | Component | Type | Purpose |
 |-----------|------|---------|
-| `tuoni-icmp-listener-0.1.0.jar` | Server plugin | ICMP listener + shellcode generation |
-| `tuoni-icmp-commands-0.1.0.jar` | Server plugin | `sleep`, `sleep-until` commands for ICMP agents |
+| `piersdot-listener-icmp-0.1.0.jar` | Server plugin | ICMP listener + shellcode generation |
+| `piersdot-commands-icmp-0.1.0.jar` | Server plugin | `sleep`, `sleep-until` commands for ICMP agents |
 
 ## Plugin IDs
 
 | JAR | Plugin ID |
 |-----|-----------|
-| `tuoni-icmp-listener` | `piersdot.listener.agent-reverse-icmp` |
-| `tuoni-icmp-commands` | `piersdot.commands.icmp` |
+| `piersdot-listener-icmp` | `piersdot.listener.agent-reverse-icmp` |
+| `piersdot-commands-icmp` | `piersdot.commands.icmp` |
 
 ## Key Features
 

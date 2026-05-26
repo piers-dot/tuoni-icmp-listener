@@ -28,7 +28,7 @@ tasks.shadowJar { enabled = false }
 // ── Listener JAR ───────────────────────────────────────────
 val listenerJar by tasks.registering(com.github.jengelman.gradle.plugins.shadow.tasks.ShadowJar::class) {
     group = "shadow"
-    archiveBaseName.set("tuoni-icmp-listener")
+    archiveBaseName.set("piersdot-listener-icmp")
     archiveClassifier.set("")
     from(sourceSets.main.get().output)
     configurations = listOf(project.configurations.runtimeClasspath.get())
@@ -50,7 +50,7 @@ val listenerJar by tasks.registering(com.github.jengelman.gradle.plugins.shadow.
 // ── Commands JAR ───────────────────────────────────────────
 val commandJar by tasks.registering(com.github.jengelman.gradle.plugins.shadow.tasks.ShadowJar::class) {
     group = "shadow"
-    archiveBaseName.set("tuoni-icmp-commands")
+    archiveBaseName.set("piersdot-commands-icmp")
     archiveClassifier.set("")
     from(sourceSets.main.get().output)
     configurations = listOf(project.configurations.runtimeClasspath.get())

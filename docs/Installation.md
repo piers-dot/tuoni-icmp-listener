@@ -15,8 +15,8 @@
 ```
 
 Output:
-- `build/libs/tuoni-icmp-listener-0.1.0.jar`
-- `build/libs/tuoni-icmp-commands-0.1.0.jar`
+- `build/libs/piersdot-listener-icmp-0.1.0.jar`
+- `build/libs/piersdot-commands-icmp-0.1.0.jar`
 
 ## Building the Shellcode
 
@@ -69,7 +69,7 @@ Output: `icmp_listener_helper` — copy to `src/main/resources/native/icmp_liste
 ## Deployment
 
 ```bash
-cp build/libs/tuoni-icmp-*.jar /srv/tuoni/plugins/server/
+cp build/libs/piersdot-*-icmp-*.jar /srv/tuoni/plugins/server/
 docker restart tuoni-server
 ```
 

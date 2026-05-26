@@ -6,8 +6,8 @@ A listener plugin that tunnels C2 traffic over ICMP echo request/reply packets, 
 
 | JAR | Plugin ID | Purpose |
 |-----|-----------|---------|
-| `tuoni-icmp-listener` | `piersdot.listener.agent-reverse-icmp` | ICMP listener + shellcode generation |
-| `tuoni-icmp-commands` | `piersdot.commands.icmp` | `sleep`, `sleep-until` commands for ICMP agents |
+| `piersdot-listener-icmp` | `piersdot.listener.agent-reverse-icmp` | ICMP listener + shellcode generation |
+| `piersdot-commands-icmp` | `piersdot.commands.icmp` | `sleep`, `sleep-until` commands for ICMP agents |
 
 ## Architecture
 
@@ -104,7 +104,7 @@ Create a listener in the Tuoni UI with the `host` field set to the server's IP a
 ./gradlew assemble
 ```
 
-Output: `build/libs/tuoni-icmp-listener-0.1.0.jar` and `build/libs/tuoni-icmp-commands-0.1.0.jar`
+Output: `build/libs/piersdot-listener-icmp-0.1.0.jar` and `build/libs/piersdot-commands-icmp-0.1.0.jar`
 
 #### Build Shellcode (optional — pre-built binaries are in `src/main/resources/native/`)
 
@@ -139,7 +139,7 @@ Copy output to `src/main/resources/native/icmp_listener_helper_{x64,arm64}`.
 #### Deploy
 
 ```bash
-scp build/libs/tuoni-icmp-*.jar server:/srv/tuoni/plugins/server/
+scp build/libs/piersdot-*-icmp-*.jar server:/srv/tuoni/plugins/server/
 ssh server "docker restart tuoni-server"
 ```
 
